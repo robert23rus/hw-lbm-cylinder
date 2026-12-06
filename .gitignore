@@ -6,10 +6,9 @@ __pycache__/
 *.nbi
 ~$*
 /results*/
+!/results/
 /report/
 /materials/
-/docs/media/*.png
-/docs/media/*.gif
 *.zip
 *.pdf
 *.docx
