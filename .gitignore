@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.nbc
+*.nbi
+~$*
+/results*/
+/report/
+/materials/
+/docs/media/*.png
+/docs/media/*.gif
+*.zip
+*.pdf
+*.docx
